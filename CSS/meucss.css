@@ -1,0 +1,434 @@
+@charset "UTF-8";
+
+/* MEU CSS */
+
+/* sempre que for chamar o css tem que colocar dentrom d apasta para deixar organizado, nao só organizado como  */
+
+.WRAPPER{
+    display: flex;   /* ajudste de caixa */
+    flex-direction: row; /* row = linha */
+    flex-wrap: wrap;/* deu 100% quebra */
+    justify-content: center;
+    align-items: center;/* alinhamento de itens deixando do centro  */
+    width: 100%;
+    height: auto; /* dps muda para 'auto' */
+    background-color: rgb(7, 6, 6);
+    margin: auto;
+}
+
+.boxlogo{
+    width: 20%;
+    height: 90px;
+    background-color:rgba(0, 0, 0, 0.5);
+}
+.tamanhologo{
+    width: 20%;
+    height: auto;
+}
+.boxMenu{
+    width: 80%;
+    height: 90px;
+    background-color: rgb(0, 0,0,0.5); /* opacidade */
+}
+.menu-fixo{
+    position: sticky;/* propriedade q congela o menu */
+    top: 0px; /* vou congelar em cima da pahina */
+    z-index: 1000;/* ordem de apariçao. coloquei ,1000 ficar realmente atras de todos  conteudos
+    da pagina*/
+    text-align: center;
+    padding: 0px;
+}
+.menu-fixo nav a{
+    /* formataçao dos links do menu FIXO */
+    margin: 0;
+}
+
+.boxBanner{
+    width: 100%;
+    height: 600px;
+    background-image: url('../IMAGENS/banner1.jpg');/*  IMAGEM de fundo na caixa */
+    background-size: cover;
+    /* ajusta o tamanho da imagem de fundo para garantir que ela cubra (cover) completamente o elemento, mesmo que isso significa corta partes da img */
+    background-position: center;
+    transition: background-image 0.5s ease-in-out;  /* carregando levemente a img 5 segundos  */
+
+    font-size: 2.8em;
+    color: rgb(255,248,248);
+    padding-top: 250px;
+    padding-right: 100px;
+    text-align: right;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.boxBanner2:hover{
+    background-image:url('../IMAGEM/banner2.png');
+}
+
+.boxPratos{
+    width: 33%;
+    height: 500px;
+    border-radius: 10px;
+    margin:1%;
+    background-color: rgb(71, 65, 77);
+    color: aliceblue;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border-radius: 0 20px 0 20px;
+    font-size: 1rem;
+    padding: 10px;
+}
+
+.tamanhoimg{
+    width: 70%;
+    height: auto;
+    border-radius: 90px;
+}
+
+.boxBannerEstatico{
+    width: 100%;
+    height: 500px;
+    /* erro de aultura pq a caixa debaixo nao deixou */
+    background-color: rgb(255, 0, 0);
+}
+.tamanhoestatico{
+    width: 100%;
+    height: 500px;
+}
+.boxRedes{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 80px;
+    background-color: rgb(162, 49, 31);
+}
+.tamanhoicon{
+    width: 35%;
+    height: auto;
+    padding: 1%;
+}
+.a{
+    text-decoration: none;
+}
+
+.boxRodape{
+    display: flex;/* para utilizar o alinhamento abixo */
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: 90px;
+    letter-spacing: 5px;
+    background-color: rgb(116, 1, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+    nav{
+
+        max-width: 100%;/* largura do nav */
+        height: 60px; /* altura dos botoes */
+        background-color: none;/* cor do fundo */
+}
+
+    nav ul{
+        list-style: none;  /* remover as bolinhas */
+        margin: 10px ;    /* margem externa dos botoes */
+        padding: 10px;
+        text-align: center;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    }
+
+    nav ul li{
+        display: inline-block; /* bolocos na msm linha */
+        margin-right: 10px; /* distancia entre os botoes */
+        font-size: 30px;
+
+}
+
+    nav ul li a{
+        padding: 10px 8px 10px 8px;
+        text-decoration: none;
+        text-align: center;   /* repetir a linha abaixo dos links normais */
+        color: rgb(255, 255, 255);
+        padding: 10px; /* texo com borda */
+
+
+}
+    nav ul li a:hover{/*  HOUVER- passar o mouse encima */
+        background-color: rgb(234, 164, 14);
+        transition: .5s; /* tempo para carregar a cor acima */
+        border-radius: 0 20px 0 20px; /* arredondamento de botao */
+    }
+
+    /*   */
+
+
+@media screen and(min-width: 376px){
+
+    .tamanhologo{
+        width: 50%;
+        height: auto;
+}
+
+    .boxPratos{
+        width: 50%;
+        height: auto;
+        margin:2%;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        border-radius: 50px;
+        font-size: 1.6vw;
+        padding: 10px;
+}
+    nav ul li{
+        display: inline-block; /* bolocos na msm linha */
+        margin-right: 10px; /* distancia entre os botoes */
+        font-size: 1.8vw;
+
+}
+
+}
+
+@media screen and(min-width: 576px){
+
+    .tamanhologo{
+        width: 20%;
+        height: auto;
+}
+
+    .boxPratos{
+        width: 50%;
+        height: auto;
+        margin:1%;
+}
+
+    nav{
+
+        max-width: 100%;/* largura do nav */
+        height: 60px; /* altura dos botoes */
+        background-color: none;/* cor do fundo */
+}
+
+    nav ul{
+        list-style: none;  /* remover as bolinhas */
+        margin: 10px ;    /* margem externa dos botoes */
+        padding: 10px;
+        text-align: center;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    }
+
+    nav ul li{
+        display: inline-block; /* bolocos na msm linha */
+        margin-right: 10px; /* distancia entre os botoes */
+        font-size: 1em;
+
+}
+
+}
+
+@media screen and(min-width: 768px){
+
+    .tamanhologo{
+        width: 50%;
+        height: auto;
+}
+
+    .boxPratos{
+        width: 20%;
+        height: auto;
+        margin:1%;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        border-radius: 0 20px 0 20px;
+        font-size: 1rem;
+        padding: 10px;
+}
+
+    nav{
+
+        max-width: 100%;/* largura do nav */
+        height: 60px; /* altura dos botoes */
+        background-color: none;/* cor do fundo */
+}
+
+    nav ul{
+        list-style: none;  /* remover as bolinhas */
+        margin: 10px ;    /* margem externa dos botoes */
+        padding: 10px;
+        text-align: center;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    }
+
+    nav ul li{
+        display: inline-block; /* bolocos na msm linha */
+        margin-right: 10px; /* distancia entre os botoes */
+        font-size: 1.8vw;
+
+}
+
+    nav ul li a{
+        padding: 10px 8px 10px 8px;
+        text-decoration: none;
+        text-align: center;   /* repetir a linha abaixo dos links normais */
+        color: rgb(255, 255, 255);
+        padding: 10px; /* texo com borda */
+
+}
+
+}
+
+@media screen and(min-width: 768px){
+
+    .tamanhologo{
+        width: 20%;
+        height: auto;
+}
+
+    .boxPratos{
+        width: 50%;
+        height: auto;
+        margin:2%;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        border-radius: 0 20px 0 20px;
+        font-size: 1rem;
+        padding: 10px;
+}
+
+    nav{
+
+        max-width: 100%;/* largura do nav */
+        height: 60px; /* altura dos botoes */
+        background-color: none;/* cor do fundo */
+}
+
+    nav ul{
+        list-style: none;  /* remover as bolinhas */
+        margin: 10px ;    /* margem externa dos botoes */
+        padding: 10px;
+        text-align: center;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    }
+
+    nav ul li{
+        display: inline-block; /* bolocos na msm linha */
+        margin-right: 10px; /* distancia entre os botoes */
+        font-size: 1.8vw;
+
+}
+
+    nav ul li a{
+        padding: 10px 8px 10px 8px;
+        text-decoration: none;
+        text-align: center;   /* repetir a linha abaixo dos links normais */
+        color: rgb(255, 255, 255);
+        padding: 10px; /* texo com borda */
+
+}
+
+}
+
+        /* CSS DO CARDAPIO */
+
+.boxCardapio{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    width:20%;
+    height:auto;
+    border-radius: 30px;
+    margin:1%;
+    background-color:  rgb(71, 65, 77);
+    color: aliceblue;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border-radius: 20px;
+    font-size: 1rem;
+    padding: 1%;
+}
+
+.imgCardapio{
+    width: 80%;
+    height: auto;
+    border-radius: 50px;
+    
+}
+
+.texto{
+    width: 18%;
+    height: 200px;
+    margin:1%;
+    background-color: rgb(91, 91, 106);
+    text-align: center;
+    color: aliceblue;
+    border-radius: 0 25px 0 25px;
+    padding: 4px;
+    font-family: cursive;
+    text-align: justify;
+    padding: 1%;
+}
+
+/* classe que aumenta quando passar o mouse  */
+
+.zoom{
+    transition: trasnform 0.3 ease;/* saviza o efeito */
+    
+}
+
+.zoom:hover{
+    transform: scale(1.1);/* aumenta 10% */
+}
+
+/* YUGEN FORMATAÇAO */
+
+.box1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 50%;
+    height: 800px;
+    background-color: rgb(7, 8, 8);
+
+}
+
+.yugenImg{
+    width: 79%;
+    height: 500px;
+    border-radius: 10px;
+}
+
+.box2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 50%;
+    height: auto;
+    background-color: rgb(0, 0, 0);
+
+}
+
+.boxfotos{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 25%;
+    height:auto;
+    margin: 1%;
+    background-color: rgb(52, 49, 49);
+    padding: 2px;
+    
+}
+
+.yugentamanho{
+    width: 100%;
+    height:400px;
+    margin: 1%;
+}
+
+.zoom{
+    transition: trasnform 0.3 ease;/* saviza o efeito */
+    
+}
+
+.zoom:hover{
+    transform: scale(1.1);/* aumenta 10% */
+}
